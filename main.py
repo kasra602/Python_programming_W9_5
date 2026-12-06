@@ -25,11 +25,14 @@ def main():
         blue = collector("blue")
 
         hex_color = "#{:02x}{:02x}{:02x}".format(red, green, blue)
+        red_bin = "{:08b}".format(red)
+        green_bin = "{:08b}".format(green)
+        blue_bin = "{:08b}".format(blue)
 
         print(RESET + "RGB Details:")
-        print("- Red " + str(red))
-        print("- Green " + str(green))
-        print("- Blue " + str(blue))
+        print("- Red " + str(red) + " (" + red_bin + ")")
+        print("- Green " + str(green) + " (" + green_bin + ")")
+        print("- Blue " + str(blue) + " (" + blue_bin + ")")
         print("- Hex " + hex_color)
     except ValueError:
         print("Couldn't perform the designed task due to the invalid input values.")
